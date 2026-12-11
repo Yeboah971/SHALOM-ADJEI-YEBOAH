@@ -27,7 +27,8 @@ latest_posts:
 
 I'm a research-oriented **geological engineer** with a strong foundation in geotechnical engineering and hydro-environmental systems. I'm
 an **Erasmus Mundus Scholar**, currently studying for the **Erasmus Mundus Joint Master's in Groundwater and Global Change: Impact and Adaptation** at Instituto Superior
-Técnico, Universidade de Lisboa. I hold a BSc in Geological Engineering from the University of Mines and Technology (UMaT), Tarkwa, Ghana.
+Técnico, Universidade de Lisboa. I hold a BSc in Geological Engineering from the University of Mines and Technology (UMaT), Tarkwa, Ghana, which I completed as a
+[Pecan Inspire Scholar](https://pecanenergies.com/media-centre/pecan-energies-and-partners-award-scholarships-to-outstanding-ghanaian-students-under-flagship-initiative/).
 
 My work integrates **machine learning, numerical modelling and field investigations** to tackle slope stability, groundwater assessment
 and infrastructure problems, linking data-driven approaches with physical soil behaviour and engineering decision-making. Before starting my
