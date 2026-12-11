@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Geological Engineer · Erasmus Mundus MSc student in Groundwater and Global Change
+subtitle: Geological Engineer · Erasmus Mundus Scholar · MSc student in Groundwater and Global Change
 
 profile:
   align: right
@@ -26,7 +26,7 @@ latest_posts:
 ---
 
 I'm a research-oriented **geological engineer** with a strong foundation in geotechnical engineering and hydro-environmental systems. I'm
-currently studying for the **Erasmus Mundus Joint Master's in Groundwater and Global Change: Impact and Adaptation** at Instituto Superior
+an **Erasmus Mundus Scholar**, currently studying for the **Erasmus Mundus Joint Master's in Groundwater and Global Change: Impact and Adaptation** at Instituto Superior
 Técnico, Universidade de Lisboa. I hold a BSc in Geological Engineering from the University of Mines and Technology (UMaT), Tarkwa, Ghana.
 
 My work integrates **machine learning, numerical modelling and field investigations** to tackle slope stability, groundwater assessment

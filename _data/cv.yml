@@ -37,6 +37,12 @@ cv:
         start_date: 2021-01
         end_date: 2024-11
 
+    Awards:
+      - title: Erasmus Mundus Joint Master's Scholarship
+        date: 2026-08
+        awarder: European Union (Erasmus+)
+        summary: Scholarship for the Erasmus Mundus Joint Master's in Groundwater and Global Change – Impact and Adaptation.
+
     Experience:
       - company: Water Resources Commission, Ghana
         position: Intern, Groundwater and Dam Safety Unit
