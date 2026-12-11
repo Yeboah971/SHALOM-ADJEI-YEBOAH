@@ -35,7 +35,7 @@ and infrastructure problems, linking data-driven approaches with physical soil b
 master's, I interned with the Groundwater and Dam Safety Unit of the Water Resources Commission of Ghana, working on borehole logging,
 groundwater and pore-pressure monitoring, embankment slope stability, and groundwater flow and contaminant transport modelling.
 
-I also build open tools for the geoscience community, including the [Kriging Tools](https://plugins.qgis.org/plugins/kriging_plugin/) and
+I review for _Heliyon_ (Elsevier), and I also build open tools for the geoscience community, including the [Kriging Tools](https://plugins.qgis.org/plugins/kriging_plugin/) and
 [Auto LULC](https://plugins.qgis.org/plugins/auto_lulc/) QGIS plugins.
 
 {% include figure.liquid loading="eager" path="assets/img/field_outcrop.jpg" title="Field mapping at a rock outcrop" class="img-fluid rounded z-depth-1" caption="Fieldwork: mapping a rock face in Ghana." %}
