@@ -1,14 +1,12 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - Yeboah971
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - Yeboah971/Grain_size_distribution_analysis-in-python
+  - Yeboah971/Denoising-Microscopic-Image-of-Minerals-in-python
+  - Yeboah971/image-segmentation-with-Gabor-Filters-in-python
+  - Yeboah971/Random-Walker-Segmentation-in-Python
+  - Yeboah971/Histogram_based-Segmentation-in-python
+  - Yeboah971/RSS-OF-CLAY-SOILS-

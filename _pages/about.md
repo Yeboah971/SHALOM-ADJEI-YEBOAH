@@ -2,16 +2,15 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Hydrogeologist · Researcher · Student
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: true # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>[Department / University]</p>
+    <p>[City, Country]</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -22,13 +21,32 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I'm **Shalom Adjei-Yeboah**, a hydrogeologist, researcher and student. My work sits where groundwater science meets data: I build
+numerical groundwater models, map aquifers and watersheds with GIS and remote sensing, and use Python and machine learning to quantify
+uncertainty in geoscience and geotechnical predictions.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+<!-- TODO(Shalom): replace this paragraph with 2–3 sentences about your current position, supervisor/lab, and what you're working on now. -->
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+I enjoy fieldwork as much as modelling, from collecting samples and logging boreholes to turning field data into maps and models that
+support better water-resource decisions.
+
+### Research interests
+
+- Groundwater flow and contaminant transport modelling
+- Aquifer characterisation and watershed morphology
+- GIS and remote sensing for water resources
+- Uncertainty quantification and machine learning in the geosciences
+
+### Skills
+
+| Area                   | Tools                                                     |
+| ---------------------- | --------------------------------------------------------- |
+| Groundwater modelling  | MODFLOW, MT3DMS, ModelMuse / GMS                          |
+| GIS & remote sensing   | ArcGIS Pro, QGIS, Google Earth Engine, USGS EarthExplorer |
+| Programming & analysis | Python (NumPy, pandas, scikit-learn, FloPy), R, Jupyter   |
+| Field methods          | Pumping-test analysis, water sampling, geological mapping |
+
+<!-- TODO(Shalom): confirm or edit the tools above. -->
