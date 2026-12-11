@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://yeboah971.github.io/SHALOM-ADJEI-YEBOAH/sitemap.xml
