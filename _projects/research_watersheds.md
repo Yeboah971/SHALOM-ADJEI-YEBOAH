@@ -13,7 +13,7 @@ A set of GIS studies across Ghana that turn digital elevation models, satellite 
   using SRTM-DEM, with implications for watershed management.
 - **Flood susceptibility:** mapping flood-prone areas of the Oti Region using the GIS-based Analytical Hierarchy Process and Frequency
   Ratio models.
-- **Landslide susceptibility:** machine-learning landslide susceptibility mapping of the Tarkwa–Nsuaem Municipality, Western Ghana.
+- **Landslide susceptibility:** machine learning and explainable AI for landslide susceptibility in the mining-dominated Tarkwa-Nsuaem Municipality.
 
 **Tools:** Esri ArcGIS Pro, QGIS, SRTM DEM, Python
 
