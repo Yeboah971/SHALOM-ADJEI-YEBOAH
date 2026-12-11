@@ -1,10 +1,7 @@
 # Social links shown on the About page, in this order.
-# TODO(Shalom): fill in the commented lines and remove the "#" to show them.
+email: shalomadjei003@gmail.com
+orcid_id: 0009-0001-1328-6584
+scholar_userid: JqnRhqkAAAAJ
+research_gate_profile: Shalom-Adjei-Yeboah
+linkedin_username: shalom-adjei-yeboah
 github_username: Yeboah971
-# email: you@example.com
-# orcid_id: 0000-0000-0000-0000
-# scholar_userid: XXXXXXXXXXXX # the "user=" part of your Google Scholar profile URL
-# linkedin_username: your-linkedin-handle
-# researchgate_profile: Your_Name
-# cv_pdf: /assets/pdf/cv.pdf
-rss_icon: false

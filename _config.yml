@@ -7,13 +7,13 @@ first_name: Shalom
 middle_name:
 last_name: Adjei-Yeboah
 contact_note: >
-  Email is the best way to reach me. I'm always happy to talk about groundwater, fieldwork and research collaborations.
+  Email is the best way to reach me. I am always happy to talk about groundwater, geotechnics, fieldwork and research collaborations.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Shalom Adjei-Yeboah: hydrogeologist, researcher and student working on groundwater, geoscience and data-driven earth science.
+  Shalom Adjei-Yeboah: geological engineer and groundwater researcher working on slope stability, hydrogeology and machine learning in the geosciences.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: hydrogeology, groundwater, MODFLOW, GIS, geoscience, research # add your own keywords or leave empty
+keywords: geological engineering, hydrogeology, groundwater, slope stability, machine learning, GIS, QGIS
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 💧 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
@@ -35,7 +35,7 @@ repo_theme_dark: dark # https://github.com/stats-organization/github-stats-exten
 # `user@host` and no `mailto:` for harvesters to scrape, and clicking one copies
 # it to the clipboard instead of opening a mail client.
 # See "Protecting email addresses from scrapers" in docs/CUSTOMIZE.md.
-protect_email: false
+protect_email: true
 
 # Off by default: the free public github-profile-trophy instance is disabled
 # (its Vercel deployment answers HTTP 402 / DEPLOYMENT_DISABLED), so every trophy

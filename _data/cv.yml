@@ -1,61 +1,142 @@
 cv:
   name: Shalom Adjei-Yeboah
-  label: Hydrogeologist and Researcher
-  # TODO(Shalom): fill in email/location and replace every [bracketed] value below.
-  email: ""
-  location: "[City, Country]"
+  label: Geological Engineer and Groundwater Researcher
+  email: shalomadjei003@gmail.com
+  location: Lisbon, Portugal
   image: ""
-  summary: Hydrogeologist and researcher working on groundwater modelling, GIS-based water-resource analysis and uncertainty quantification in the geosciences.
+  summary: >-
+    Research-oriented Geological Engineer with a strong foundation in geotechnical engineering and hydro-environmental systems. Experienced
+    in integrating machine learning, numerical modelling and field-based investigations for slope stability, groundwater assessment and
+    infrastructure-related challenges, linking data-driven approaches with physical soil behaviour and engineering decision-making.
 
   social_networks:
+    - network: ORCID
+      username: 0009-0001-1328-6584
+    - network: Google Scholar
+      username: JqnRhqkAAAAJ
+    - network: ResearchGate
+      username: Shalom-Adjei-Yeboah
+    - network: LinkedIn
+      username: shalom-adjei-yeboah
     - network: GitHub
       username: Yeboah971
 
   sections:
     Education:
-      - institution: "[University]"
-        location: "[City, Country]"
-        area: "[Programme, e.g. Hydrogeology]"
-        studyType: "[Degree, e.g. MSc]"
-        start_date: "[YYYY]"
+      - institution: Instituto Superior Técnico, Universidade de Lisboa
+        location: Lisbon, Portugal
+        area: Groundwater and Global Change – Impact and Adaptation
+        studyType: Erasmus Mundus Joint Master's
+        start_date: 2026-08
         end_date: present
-        highlights:
-          - "Thesis: [title]"
 
-      - institution: "[University]"
-        location: "[City, Country]"
-        area: "[Programme, e.g. Geological Engineering]"
-        studyType: "[Degree, e.g. BSc]"
-        start_date: "[YYYY]"
-        end_date: "[YYYY]"
+      - institution: University of Mines and Technology
+        location: Tarkwa, Ghana
+        area: Geological Engineering
+        studyType: BSc
+        start_date: 2021-01
+        end_date: 2024-11
 
     Experience:
-      - company: "[Organisation]"
-        position: "[Role, e.g. Research Assistant]"
-        location: "[City, Country]"
-        start_date: "[YYYY]"
-        end_date: present
+      - company: Water Resources Commission, Ghana
+        position: Intern, Groundwater and Dam Safety Unit
+        location: Ghana
+        start_date: 2024-10
+        end_date: 2026-09
         highlights:
-          - "[What you did and achieved]"
+          - Assisted in site investigations, including borehole logging, lithological characterisation and laboratory analysis.
+          - Monitored groundwater levels and pore pressure using installed instrumentation.
+          - Performed slope stability analysis to assess embankment safety under varying hydraulic conditions.
+          - Assisted in groundwater flow simulations and contaminant transport modelling.
+          - Contributed to technical reporting and compliance documentation.
+
+      - company: University of Mines and Technology
+        position: Intern, Geotechnical Field and Laboratory Analysis
+        location: Tarkwa, Ghana
+        start_date: 2023-10
+        end_date: 2023-12
+        highlights:
+          - Site characterisation with a senior geotechnician, including soil sampling and lithological mapping.
+          - Core logging of borehole samples, rock face mapping, piezometric readings and rainfall data collection.
+          - Laboratory testing including UCS, Brazilian tensile, triaxial, direct shear and point load tests.
+
+      - company: Cadmus Mining Service Limited
+        position: Intern, Geological Exploration
+        location: Ghana
+        start_date: 2023-06
+        end_date: 2023-07
+        highlights:
+          - Geological mapping and geochemical analysis for gold exploration in the Bogoso terrains of the Tarkwaian.
+          - Field geological and geotechnical data collection, logging and interpretation.
+          - Garmin GPS and MapInfo mapping of sampling points and topography; auger drilling QA/QC sampling.
+
+      - company: Ghana Water Company Limited
+        position: Intern, Water Treatment and Ecological Monitoring
+        location: Ghana
+        start_date: 2022-10
+        end_date: 2022-12
+        highlights:
+          - Physicochemical and microbiological analysis of groundwater and treated water.
+          - Principal component analysis of groundwater isotopic data to assess origin and recharge.
+          - Hydrochemical characterisation of aquifer systems and potential fluoride sources.
+
+    Projects:
+      - name: AngloGold Ashanti Iduapriem
+        summary: Seepage assessment at the south embankment of a Tailings Storage Facility and biotreatment of groundwater contamination from old waste rock dumps.
+      - name: Pinkass Mining Limited
+        summary: Geotechnical evaluation of open-pit slope failure mechanisms, stabilisation design and mine layout redesign.
+      - name: planetGOLD Ghana
+        summary: Supporting safer, mercury-free gold processing and capacity building in the ASGM sector.
+      - name: Greater Amanzule Wetland Conservation
+        summary: Mangrove reforestation, biodiversity monitoring and climate-smart livelihoods.
+
+    Teaching:
+      - label: Physics Tutor, Ideal College Ghana (Esiama), 2020
+        details: Taught Senior High School physics (mechanics, electricity, thermodynamics) and supported exam preparation.
+      - label: Geography Tutor, Kwame Nkrumah Senior High School (Axim), 2020
+        details: Taught physical, human and environmental geography and map-reading skills.
+
+    Leadership:
+      - label: Public Relations Officer, Association of Drilling and Geology Students (ADGES-UMaT), 2022–2023
+        details: Led the editorial board's digital magazine production and represented student concerns to the department.
+      - label: Partnership Development Committee, AIESEC (UMaT), 2022–2023
+        details: Managed outreach, helped secure financial aid opportunities and designed graphics for the team.
+      - label: Science Club President, Kwame Nkrumah Senior High School, 2018–2019
+        details: Started mentorship programmes connecting students with over 120 STEM professionals.
 
     Skills:
-      - name: Groundwater modelling
-        level: Advanced
-        icon: fa-solid fa-water
-        keywords: "MODFLOW, MT3DMS, FloPy, ModelMuse"
+      - name: Geotechnical analysis
+        icon: fa-solid fa-mountain
+        keywords: "3D slope stability with Rocscience Slide3 and RS3, laboratory soil and rock testing, risk assessment and mitigation"
+      - name: Machine learning
+        icon: fa-solid fa-brain
+        keywords: "Python, TensorFlow, Keras, scikit-learn, conformal prediction, explainable AI"
       - name: GIS and remote sensing
-        level: Advanced
         icon: fa-solid fa-map
-        keywords: "ArcGIS Pro, QGIS, Google Earth Engine, DEM analysis"
-      - name: Programming and data analysis
-        level: Advanced
-        icon: fa-solid fa-code
-        keywords: "Python, R, pandas, scikit-learn, Jupyter"
-      - name: Field methods
-        level: Intermediate
-        icon: fa-solid fa-person-hiking
-        keywords: "Pumping tests, water sampling, geological mapping"
+        keywords: "Esri ArcGIS Pro, QGIS and plugin development, DEM analysis, environmental monitoring"
+      - name: Communication
+        icon: fa-solid fa-pen
+        keywords: "Academic writing, technical reporting"
+
+    Affiliations:
+      - bullet: Member, Ghana Institute of Geoscientists (GHIG), 2023 – present
+      - bullet: Member, West African Institute of Mining, Metallurgy and Petroleum (WAIMM), 2022 – present
+      - bullet: Member, Australasian Institute of Mining and Metallurgy (AusIMM), 2023 – present
+
+    Certificates:
+      - name: Spatial Data Science – The New Frontline in Analytics
+        issuer: Esri MOOC
+        date: 2025-10
+      - name: Spatial Analysis Training
+        issuer: Esri MOOC
+        date: 2024-11
+      - name: Data Analysis in Python Jupyter Notebook
+        issuer: Start-Tech Academy, Udemy
+        date: 2023-09
+      - name: Python for Deep Learning and Machine Learning
+        issuer: Start-Tech Academy, Udemy
+        date: 2023-06
 
     Languages:
       - name: English
-        summary: "Fluent"
+        summary: Fluent

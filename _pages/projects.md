@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Research and fieldwork in hydrogeology, GIS and geoscience data analysis.
+description: Research, field projects and open-source tools in geotechnics, hydrogeology and GIS.
 nav: true
 nav_order: 3
-display_categories: [research, code]
+display_categories: [research, software, code]
 horizontal: false
 ---
 
