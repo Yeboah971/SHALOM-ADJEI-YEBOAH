@@ -5,7 +5,7 @@ permalink: /projects/
 description: Research, field projects and open-source tools in geotechnics, hydrogeology and GIS.
 nav: true
 nav_order: 3
-display_categories: [research, software, code]
+display_categories: [research, software, service, code]
 horizontal: false
 ---
 
