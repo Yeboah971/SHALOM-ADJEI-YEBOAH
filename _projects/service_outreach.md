@@ -8,7 +8,7 @@ img: assets/img/service/world_rivers_day.jpg
 ---
 
 Alongside research, I've volunteered my time on water-related service activities in Ghana: taking part in World Rivers Day activities with
-the Water Resources Commission, measuring groundwater levels in community wells, sampling river water, and speaking on local radio to raise
+the Water Resources Commission (including tree planting and drone mapping), measuring groundwater levels in community wells, sampling river water, and speaking on local radio to raise
 public awareness about protecting water resources.
 
 <div class="row">
@@ -31,5 +31,14 @@ public awareness about protecting water resources.
   </div>
   <div class="col-sm-4 mt-3">
     {% include figure.liquid loading="eager" path="assets/img/service/radio_space_fm.jpg" title="World Rivers Day radio discussion on Space FM" class="img-fluid rounded z-depth-1" caption="World Rivers Day radio discussion on Space FM" %}
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-sm-6 mt-3">
+    {% include figure.liquid loading="eager" path="assets/img/service/tree_planting.jpg" title="Planting seedlings during World Rivers Day activities" class="img-fluid rounded z-depth-1" caption="Planting seedlings during World Rivers Day activities" %}
+  </div>
+  <div class="col-sm-6 mt-3">
+    {% include figure.liquid loading="eager" path="assets/img/service/drone_survey.jpg" title="Flying a drone for site mapping on World Rivers Day" class="img-fluid rounded z-depth-1" caption="Flying a drone for site mapping on World Rivers Day" %}
   </div>
 </div>
