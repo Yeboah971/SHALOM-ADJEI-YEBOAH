@@ -2,7 +2,7 @@
 layout: page
 title: Residual friction angle of clay soils
 description: Hybrid ML with explainable AI, plus a web app for engineers
-importance: 3
+importance: 5
 category: research
 related_publications: true
 ---

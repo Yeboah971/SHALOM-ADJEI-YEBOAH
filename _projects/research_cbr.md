@@ -2,7 +2,7 @@
 layout: page
 title: Uncertainty-aware CBR estimation
 description: Conformal prediction of California Bearing Ratio for tropical subgrade soils
-importance: 2
+importance: 4
 category: research
 related_publications: true
 ---

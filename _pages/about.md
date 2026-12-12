@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Geological Engineer · Erasmus Mundus Scholar · MSc student in Groundwater and Global Change
+subtitle: Hydrogeologist · Environmental Geoscientist · Erasmus Mundus Scholar
 
 profile:
   align: right
@@ -25,34 +25,38 @@ latest_posts:
   enabled: false
 ---
 
-I'm a research-oriented **geological engineer** with a strong foundation in geotechnical engineering and hydro-environmental systems. I'm
-an **Erasmus Mundus Scholar**, currently studying for the **Erasmus Mundus Joint Master's in Groundwater and Global Change: Impact and Adaptation** at Instituto Superior
-Técnico, Universidade de Lisboa. I hold a BSc in Geological Engineering from the University of Mines and Technology (UMaT), Tarkwa, Ghana, which I completed as a
+I'm a **hydrogeologist and environmental geoscientist** working on groundwater, water quality and the protection of water resources. I'm an
+**Erasmus Mundus Scholar**, currently studying for the **Erasmus Mundus Joint Master's in Groundwater and Global Change: Impact and
+Adaptation** at Instituto Superior Técnico, Universidade de Lisboa. I hold a BSc in Geological Engineering from the University of Mines and
+Technology (UMaT), Tarkwa, Ghana, which I completed as a
 [Pecan Inspire Scholar](https://pecanenergies.com/media-centre/pecan-energies-and-partners-award-scholarships-to-outstanding-ghanaian-students-under-flagship-initiative/).
 
-My work integrates **machine learning, numerical modelling and field investigations** to tackle slope stability, groundwater assessment
-and infrastructure problems, linking data-driven approaches with physical soil behaviour and engineering decision-making. Before starting my
-master's, I interned with the Groundwater and Dam Safety Unit of the Water Resources Commission of Ghana, working on borehole logging,
-groundwater and pore-pressure monitoring, embankment slope stability, and groundwater flow and contaminant transport modelling.
+Most of my experience is with **water in the environment**. At the Water Resources Commission of Ghana's Groundwater and Dam Safety Unit I
+logged boreholes, monitored groundwater levels and pore pressure, and supported groundwater flow and contaminant transport modelling. At
+Ghana Water Company I analysed the chemistry and microbiology of groundwater and treated water, and used isotope data to understand aquifer
+recharge and fluoride sources. I've also worked on tailings seepage and groundwater contamination at a gold mine, wetland and mangrove
+conservation in the Greater Amanzule Wetlands, and mercury-free mining with planetGOLD Ghana.
 
-I review for _Heliyon_ (Elsevier), and I also build open tools for the geoscience community, including the [Kriging Tools](https://plugins.qgis.org/plugins/kriging_plugin/) and
-[Auto LULC](https://plugins.qgis.org/plugins/auto_lulc/) QGIS plugins.
+Alongside fieldwork, I use **GIS, remote sensing and machine learning** to map watersheds, floods and landslides and to make geoscience
+predictions more reliable. I review for _Heliyon_ (Elsevier), and I build open tools for the community, including the
+[Kriging Tools](https://plugins.qgis.org/plugins/kriging_plugin/) and [Auto LULC](https://plugins.qgis.org/plugins/auto_lulc/) QGIS plugins.
 
-{% include figure.liquid loading="eager" path="assets/img/field_outcrop.jpg" title="Field mapping at a rock outcrop" class="img-fluid rounded z-depth-1" caption="Fieldwork: mapping a rock face in Ghana." %}
+{% include figure.liquid loading="eager" path="assets/img/field_outcrop.jpg" title="Field mapping at a rock outcrop" class="img-fluid rounded z-depth-1" caption="Fieldwork in Ghana." %}
 
 ### Research interests
 
-- Groundwater assessment, flow and contaminant transport
-- Slope stability and geotechnical risk
-- Uncertainty quantification and explainable machine learning in the geosciences
-- GIS and remote sensing for watershed, flood and landslide hazard mapping
+- Groundwater resources, recharge and sustainable management under global change
+- Groundwater quality, hydrochemistry and contaminant transport
+- Watershed hydrology, flood risk and land use / land cover change
+- Environmental impacts of mining on water, and remediation
+- GIS, remote sensing and machine learning for water and geohazards
 
 ### Skills
 
-| Area                   | Tools and methods                                                                |
-| ---------------------- | -------------------------------------------------------------------------------- |
-| Geotechnical analysis  | Rocscience Slide3 and RS3 (3D slope stability), UCS, BTS, triaxial, direct shear |
-| Machine learning       | Python, TensorFlow, Keras, scikit-learn, conformal prediction, SHAP              |
-| GIS and remote sensing | Esri ArcGIS Pro, QGIS (plugin development), SRTM DEM analysis                    |
-| Hydrogeology           | Groundwater monitoring, hydrochemistry, flow and contaminant transport modelling |
-| Field methods          | Borehole and core logging, geological mapping, rock face mapping, sampling       |
+| Area                   | Tools and methods                                                                         |
+| ---------------------- | ----------------------------------------------------------------------------------------- |
+| Hydrogeology           | Groundwater level and pore-pressure monitoring, flow and contaminant transport modelling  |
+| Water quality          | Physicochemical and microbiological analysis, hydrochemistry, isotope data, PCA           |
+| GIS and remote sensing | Esri ArcGIS Pro, QGIS (plugin development), SRTM DEM, Landsat / Sentinel-2 classification |
+| Data science           | Python, TensorFlow, Keras, scikit-learn, conformal prediction, explainable AI             |
+| Field and geotechnical | Borehole and core logging, geological mapping, Rocscience Slide3 / RS3, lab soil testing  |

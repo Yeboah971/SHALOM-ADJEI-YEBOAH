@@ -1,13 +1,13 @@
 cv:
   name: Shalom Adjei-Yeboah
-  label: Geological Engineer and Groundwater Researcher
+  label: Hydrogeologist and Environmental Geoscientist
   email: shalomadjei003@gmail.com
   location: Lisbon, Portugal
   image: ""
   summary: >-
-    Research-oriented Geological Engineer with a strong foundation in geotechnical engineering and hydro-environmental systems. Experienced
-    in integrating machine learning, numerical modelling and field-based investigations for slope stability, groundwater assessment and
-    infrastructure-related challenges, linking data-driven approaches with physical soil behaviour and engineering decision-making.
+    Hydrogeologist and environmental geoscientist with a background in geological engineering. Experienced in groundwater monitoring and
+    modelling, water quality and hydrochemistry, mine-water and environmental impact work, and GIS-based watershed and hazard mapping,
+    combining field investigations with numerical modelling and machine learning to support sustainable water-resource decisions.
 
   social_networks:
     - network: ORCID
@@ -117,6 +117,9 @@ cv:
         details: Started mentorship programmes connecting students with over 120 STEM professionals.
 
     Skills:
+      - name: Hydrogeology and water quality
+        icon: fa-solid fa-droplet
+        keywords: "Groundwater level and pore-pressure monitoring, groundwater flow and contaminant transport modelling, hydrochemistry, isotope data analysis, physicochemical and microbiological water analysis"
       - name: Geotechnical analysis
         icon: fa-solid fa-mountain
         keywords: "3D slope stability with Rocscience Slide3 and RS3, laboratory soil and rock testing, risk assessment and mitigation"

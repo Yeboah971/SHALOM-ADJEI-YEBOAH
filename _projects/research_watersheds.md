@@ -2,7 +2,7 @@
 layout: page
 title: Watersheds, floods and landslides in Ghana
 description: GIS and remote sensing for hydrological and geohazard mapping
-importance: 4
+importance: 1
 category: research
 related_publications: true
 ---

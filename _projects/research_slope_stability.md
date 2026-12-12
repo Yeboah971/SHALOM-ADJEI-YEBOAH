@@ -2,7 +2,7 @@
 layout: page
 title: Reliable slope stability prediction
 description: Conformal prediction and explainable ML for slope stability with guaranteed coverage
-importance: 1
+importance: 3
 category: research
 related_publications: true
 ---
