@@ -7,7 +7,7 @@ category: research
 img: assets/img/field_outcrop.jpg
 ---
 
-{% include figure.liquid loading="eager" path="assets/img/field_outcrop.jpg" title="Field mapping" class="img-fluid rounded z-depth-1" %}
+{% include figure.liquid loading="eager" path="assets/img/field_outcrop.jpg" title="Rock face mapping fieldwork" class="img-fluid rounded z-depth-1" %}
 
 Field and industry work in Ghana focused on protecting groundwater and the wider environment:
 

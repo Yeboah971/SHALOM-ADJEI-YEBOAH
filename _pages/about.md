@@ -41,7 +41,7 @@ Alongside fieldwork, I use **GIS, remote sensing and machine learning** to map w
 predictions more reliable. I review for _Heliyon_ (Elsevier), and I build open tools for the community, including the
 [Kriging Tools](https://plugins.qgis.org/plugins/kriging_plugin/) and [Auto LULC](https://plugins.qgis.org/plugins/auto_lulc/) QGIS plugins.
 
-{% include figure.liquid loading="eager" path="assets/img/field_outcrop.jpg" title="Field mapping at a rock outcrop" class="img-fluid rounded z-depth-1" caption="Fieldwork in Ghana." %}
+{% include figure.liquid loading="eager" path="assets/img/field_outcrop.jpg" title="Rock face mapping fieldwork" class="img-fluid rounded z-depth-1" caption="Rock face mapping during fieldwork in Ghana." %}
 
 ### Research interests
 
