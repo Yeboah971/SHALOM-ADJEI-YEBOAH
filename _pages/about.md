@@ -33,7 +33,8 @@ Tarkwa, Ghana, completed as a
 
 My research couples **field characterisation, numerical modelling and statistical learning** to quantify subsurface behaviour and its
 uncertainty. Recent work includes conformal prediction for slope stability and subgrade bearing capacity, explainable machine learning for
-the residual shear strength of clay soils, DEM-based basin morphometry of the Pra, Tano, Ankobra and Bia river basins, and GIS-based flood
+the residual shear strength of clay soils (deployed as a free [web app](https://geotechnical01.streamlit.app/) that predicts the residual
+friction angle from soil index properties), DEM-based basin morphometry of the Pra, Tano, Ankobra and Bia river basins, and GIS-based flood
 and landslide susceptibility mapping in southern Ghana.
 
 With the Groundwater and Dam Safety Unit of the Water Resources Commission of Ghana, I carried out borehole logging and lithological

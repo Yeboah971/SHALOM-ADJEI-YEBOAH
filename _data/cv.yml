@@ -96,6 +96,9 @@ cv:
           - Hydrochemical characterisation of aquifer systems and identification of potential fluoride sources.
 
     Projects:
+      - name: Residual Friction Angle Prediction Web App
+        url: https://geotechnical01.streamlit.app/
+        summary: Streamlit application that predicts the residual friction angle of clay soils from index properties (Liquid Limit, Plasticity Index, change in Plasticity Index, Clay Fraction) using explainable machine learning.
       - name: AngloGold Ashanti Iduapriem
         summary: Seepage assessment at the south embankment of a Tailings Storage Facility and biotreatment of groundwater contamination from old waste rock dumps.
       - name: Pinkass Mining Limited
