@@ -142,6 +142,10 @@ cv:
       - bullet: Member, Australasian Institute of Mining and Metallurgy (AusIMM), 2023 – present
 
     Certificates:
+      - name: QGIS for Groundwater Applications (20 h; data management, interpolation, 2D/3D visualisation, aquifer and catchment delineation, map design)
+        issuer: IHE Delft Institute for Water Education / QGIS.org certification (ID QGIS-9514)
+        date: 2026-09
+        url: https://certification.qgis.org/en/qgis/certificate/QGIS-9514/
       - name: Spatial Data Science – The New Frontline in Analytics
         issuer: Esri MOOC
         date: 2025-10
