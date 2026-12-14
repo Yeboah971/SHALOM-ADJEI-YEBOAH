@@ -26,14 +26,15 @@ latest_posts:
 ---
 
 I am a **hydrogeologist and geological engineer** working on groundwater systems, hydro-environmental processes and geohazards. As an
-**Erasmus Mundus Scholar**, I am pursuing the **Joint Master's in Groundwater and Global Change: Impact and Adaptation** at Instituto
+**Erasmus Mundus Scholar**, I am pursuing the [**Joint Master's in Groundwater and Global Change: Impact and Adaptation**](https://www.groundwatermaster.eu/) at Instituto
 Superior Técnico, Universidade de Lisboa. I hold a BSc in Geological Engineering from the University of Mines and Technology (UMaT),
 Tarkwa, Ghana, completed as a
 [Pecan Inspire Scholar](https://pecanenergies.com/media-centre/pecan-energies-and-partners-award-scholarships-to-outstanding-ghanaian-students-under-flagship-initiative/).
 
 My research couples **field characterisation, numerical modelling and statistical learning** to quantify subsurface behaviour and its
 uncertainty. Recent work includes conformal prediction for slope stability and subgrade bearing capacity, explainable machine learning for
-the residual shear strength of clay soils, DEM-based basin morphometry of the Pra, Tano, Ankobra and Bia river basins, and GIS-based flood
+the residual shear strength of clay soils (deployed as a free [web app](https://geotechnical01.streamlit.app/) that predicts the residual
+friction angle from soil index properties), DEM-based basin morphometry of the Pra, Tano, Ankobra and Bia river basins, and GIS-based flood
 and landslide susceptibility mapping in southern Ghana.
 
 With the Groundwater and Dam Safety Unit of the Water Resources Commission of Ghana, I carried out borehole logging and lithological
@@ -46,7 +47,7 @@ I serve as a reviewer for _Heliyon_ (Elsevier) and develop open geospatial tools
 [Kriging Tools](https://plugins.qgis.org/plugins/kriging_plugin/) (ordinary and universal kriging with variogram diagnostics) and
 [Auto LULC](https://plugins.qgis.org/plugins/auto_lulc/) QGIS plugins.
 
-{% include figure.liquid loading="eager" path="assets/img/groundwater_system.jpg" title="Hydrogeological cross-section" class="img-fluid rounded z-depth-1" caption="Hydrogeological cross-section: unconfined sand and gravel aquifer over a clay aquitard, a confined sandstone aquifer, shale and fractured granite bedrock, with recharge, a pumping well cone of depression, a flowing artesian well and groundwater discharge to a river." %}
+{% include figure.liquid loading="eager" path="assets/img/groundwater_system.jpg" title="Hydrogeological cross-section" class="img-fluid rounded z-depth-1" caption="Hydrogeological cross-section" %}
 
 ### Research interests
 
