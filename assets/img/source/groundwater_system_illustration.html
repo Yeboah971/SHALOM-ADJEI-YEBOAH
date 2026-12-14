@@ -1,0 +1,231 @@
+<html>
+  <body style="margin: 0; background: #fff">
+    <svg xmlns="http://www.w3.org/2000/svg" width="1800" height="900" viewBox="0 0 1800 900">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#6fb3e0" />
+          <stop offset="1" stop-color="#d7ecf7" />
+        </linearGradient>
+        <filter id="grain" x="0" y="0" width="100%" height="100%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="3" />
+          <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.25 0" />
+          <feComposite in2="SourceGraphic" operator="in" />
+          <feBlend in="SourceGraphic" mode="multiply" />
+        </filter>
+        <filter id="coarse" x="0" y="0" width="100%" height="100%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.25" numOctaves="4" seed="7" />
+          <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.25 0" />
+          <feComposite in2="SourceGraphic" operator="in" />
+          <feBlend in="SourceGraphic" mode="multiply" />
+        </filter>
+        <filter id="strata" x="0" y="0" width="100%" height="100%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.004 0.12" numOctaves="3" seed="11" />
+          <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.3 0" />
+          <feComposite in2="SourceGraphic" operator="in" />
+          <feBlend in="SourceGraphic" mode="multiply" />
+        </filter>
+        <filter id="rockf" x="0" y="0" width="100%" height="100%">
+          <feTurbulence type="turbulence" baseFrequency="0.02 0.05" numOctaves="5" seed="4" />
+          <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.7 0" />
+          <feComposite in2="SourceGraphic" operator="in" />
+          <feBlend in="SourceGraphic" mode="multiply" />
+        </filter>
+        <filter id="soft"><feGaussianBlur stdDeviation="1.2" /></filter>
+        <pattern id="gravel" width="34" height="30" patternUnits="userSpaceOnUse">
+          <ellipse cx="7" cy="8" rx="5" ry="3.5" fill="#8a7a5c" opacity=".55" />
+          <ellipse cx="24" cy="6" rx="3.5" ry="2.5" fill="#6d6048" opacity=".5" />
+          <ellipse cx="17" cy="20" rx="6" ry="4" fill="#9b8a68" opacity=".5" />
+          <ellipse cx="4" cy="25" rx="3" ry="2" fill="#5f5440" opacity=".5" />
+          <ellipse cx="29" cy="24" rx="4" ry="3" fill="#7d6e52" opacity=".55" />
+        </pattern>
+        <pattern id="sandst" width="70" height="26" patternUnits="userSpaceOnUse">
+          <path d="M0 13 Q18 10 35 13 T70 13" stroke="#7a5a32" stroke-width="1.2" fill="none" opacity=".45" />
+          <circle cx="12" cy="5" r="1.2" fill="#6a4a28" opacity=".5" />
+          <circle cx="50" cy="20" r="1.2" fill="#6a4a28" opacity=".5" />
+        </pattern>
+        <pattern id="shale" width="80" height="9" patternUnits="userSpaceOnUse">
+          <path d="M0 4.5 H52 M58 4.5 H80" stroke="#3b3f47" stroke-width="1.4" opacity=".55" />
+        </pattern>
+        <pattern id="clayp" width="60" height="14" patternUnits="userSpaceOnUse">
+          <path d="M0 7 H60" stroke="#5d6b6e" stroke-width="1.5" opacity=".5" />
+          <path d="M10 3 H30 M40 11 H55" stroke="#5d6b6e" stroke-width="1" opacity=".4" />
+        </pattern>
+        <pattern id="granite" width="40" height="40" patternUnits="userSpaceOnUse">
+          <path d="M4 8 l4 -3 l3 4 z M22 28 l5 -2 l1 5 z M30 10 l3 3 l-4 2 z" fill="#f2e8e0" opacity=".55" />
+          <circle cx="14" cy="22" r="1.8" fill="#1d1d22" opacity=".6" />
+          <circle cx="34" cy="34" r="1.5" fill="#1d1d22" opacity=".6" />
+        </pattern>
+        <pattern id="water" width="16" height="16" patternUnits="userSpaceOnUse">
+          <circle cx="4" cy="4" r="1.6" fill="#1f6fb8" opacity=".55" />
+          <circle cx="12" cy="12" r="1.6" fill="#1f6fb8" opacity=".55" />
+        </pattern>
+        <marker id="ar" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="10" refY="9" orient="auto">
+          <path d="M0 0 L18 9 L0 18 z" fill="#0d4f8f" />
+        </marker>
+        <clipPath id="satU">
+          <path d="M0 385 Q500 372 900 380 Q1150 386 1290 374 L1420 374 Q1560 360 1800 352 L1800 520 Q1300 505 900 535 Q450 560 0 540 Z" />
+        </clipPath>
+        <clipPath id="confined"><path d="M0 595 Q450 615 900 590 Q1300 560 1800 580 L1800 690 Q1300 670 900 700 Q450 725 0 705 Z" /></clipPath>
+      </defs>
+      <rect width="1800" height="900" fill="#fff" />
+      <rect width="1800" height="420" fill="url(#sky)" />
+      <!-- distant hills -->
+      <path d="M0 210 Q200 150 420 190 Q650 120 900 185 Q1150 140 1400 190 Q1600 160 1800 185 L1800 300 L0 300 Z" fill="#9db9a2" opacity=".7" />
+      <path d="M0 240 Q300 200 600 236 Q900 205 1200 238 Q1500 210 1800 232 L1800 300 L0 300 Z" fill="#7aa27a" opacity=".8" />
+      <!-- clouds and rain over recharge area -->
+      <g fill="#ffffff" opacity=".9" filter="url(#soft)">
+        <ellipse cx="230" cy="70" rx="120" ry="34" />
+        <ellipse cx="320" cy="55" rx="90" ry="40" />
+        <ellipse cx="160" cy="80" rx="70" ry="26" />
+        <ellipse cx="1180" cy="60" rx="80" ry="24" />
+        <ellipse cx="1240" cy="48" rx="60" ry="28" />
+      </g>
+      <g fill="#6b7d8c" opacity=".55" filter="url(#soft)"><ellipse cx="260" cy="92" rx="140" ry="20" /></g>
+      <g stroke="#4a86c0" stroke-width="2.2" opacity=".6">
+        <path
+          d="M150 110 l-12 60 M185 110 l-12 60 M220 110 l-12 60 M255 110 l-12 60 M290 110 l-12 60 M325 110 l-12 60 M360 110 l-12 60 M168 175 l-10 50 M203 175 l-10 50 M238 175 l-10 50 M273 175 l-10 50 M308 175 l-10 50 M343 175 l-10 50"
+        />
+      </g>
+      <!-- land surface layers -->
+      <!-- bedrock granite (bottom) -->
+      <path d="M0 800 Q450 770 900 790 Q1350 810 1800 780 L1800 900 L0 900 Z" fill="#8c7f86" />
+      <path d="M0 800 Q450 770 900 790 Q1350 810 1800 780 L1800 900 L0 900 Z" fill="url(#granite)" />
+      <path d="M0 800 Q450 770 900 790 Q1350 810 1800 780 L1800 900 L0 900 Z" fill="#8c7f86" filter="url(#rockf)" opacity=".55" />
+      <g stroke="#3a3238" stroke-width="2" fill="none" opacity=".7">
+        <path d="M300 900 L320 860 L310 830 L330 800" />
+        <path d="M760 900 L745 850 L770 810" />
+        <path d="M1300 900 L1320 870 L1305 830 L1325 805" />
+      </g>
+      <!-- shale -->
+      <path d="M0 705 Q450 725 900 700 Q1300 670 1800 690 L1800 780 Q1350 810 900 790 Q450 770 0 800 Z" fill="#6f7480" />
+      <path d="M0 705 Q450 725 900 700 Q1300 670 1800 690 L1800 780 Q1350 810 900 790 Q450 770 0 800 Z" fill="url(#shale)" />
+      <path
+        d="M0 705 Q450 725 900 700 Q1300 670 1800 690 L1800 780 Q1350 810 900 790 Q450 770 0 800 Z"
+        fill="#6f7480"
+        filter="url(#strata)"
+        opacity=".6"
+      />
+      <!-- confined sandstone aquifer -->
+      <path d="M0 595 Q450 615 900 590 Q1300 560 1800 580 L1800 690 Q1300 670 900 700 Q450 725 0 705 Z" fill="#c9a26a" />
+      <path d="M0 595 Q450 615 900 590 Q1300 560 1800 580 L1800 690 Q1300 670 900 700 Q450 725 0 705 Z" fill="url(#sandst)" />
+      <path
+        d="M0 595 Q450 615 900 590 Q1300 560 1800 580 L1800 690 Q1300 670 900 700 Q450 725 0 705 Z"
+        fill="#c9a26a"
+        filter="url(#grain)"
+        opacity=".55"
+      />
+      <rect x="0" y="540" width="1800" height="200" fill="#2f86d6" opacity=".22" clip-path="url(#confined)" />
+      <rect x="0" y="540" width="1800" height="200" fill="url(#water)" opacity=".6" clip-path="url(#confined)" />
+      <!-- clay aquitard -->
+      <path d="M0 540 Q450 560 900 535 Q1300 505 1800 520 L1800 580 Q1300 560 900 590 Q450 615 0 595 Z" fill="#8fa3a3" />
+      <path d="M0 540 Q450 560 900 535 Q1300 505 1800 520 L1800 580 Q1300 560 900 590 Q450 615 0 595 Z" fill="url(#clayp)" />
+      <path
+        d="M0 540 Q450 560 900 535 Q1300 505 1800 520 L1800 580 Q1300 560 900 590 Q450 615 0 595 Z"
+        fill="#8fa3a3"
+        filter="url(#strata)"
+        opacity=".6"
+      />
+      <!-- unconfined sand & gravel aquifer (from surface to clay) -->
+      <path
+        d="M0 286 Q300 278 600 290 Q900 300 1150 318 Q1240 330 1290 372 L1420 372 Q1480 330 1600 318 Q1700 312 1800 310 L1800 520 Q1300 505 900 535 Q450 560 0 540 Z"
+        fill="#d4b483"
+      />
+      <path
+        d="M0 286 Q300 278 600 290 Q900 300 1150 318 Q1240 330 1290 372 L1420 372 Q1480 330 1600 318 Q1700 312 1800 310 L1800 520 Q1300 505 900 535 Q450 560 0 540 Z"
+        fill="url(#gravel)"
+      />
+      <path
+        d="M0 286 Q300 278 600 290 Q900 300 1150 318 Q1240 330 1290 372 L1420 372 Q1480 330 1600 318 Q1700 312 1800 310 L1800 520 Q1300 505 900 535 Q450 560 0 540 Z"
+        fill="#d4b483"
+        filter="url(#coarse)"
+        opacity=".5"
+      />
+      <!-- saturated zone tint -->
+      <rect x="0" y="300" width="1800" height="260" fill="#1f7fd8" opacity=".5" clip-path="url(#satU)" />
+      <rect x="0" y="300" width="1800" height="260" fill="url(#water)" opacity=".55" clip-path="url(#satU)" />
+      <!-- topsoil -->
+      <path
+        d="M0 286 Q300 278 600 290 Q900 300 1150 318 Q1240 330 1290 372 L1290 360 Q1240 318 1150 306 Q900 288 600 278 Q300 266 0 274 Z"
+        fill="#5a4028"
+      />
+      <path d="M1420 372 Q1480 330 1600 318 Q1700 312 1800 310 L1800 298 Q1700 300 1600 306 Q1480 318 1420 360 Z" fill="#5a4028" />
+      <path
+        d="M0 274 Q300 266 600 278 Q900 288 1150 306 Q1240 318 1290 360 L1290 352 Q1240 310 1150 298 Q900 280 600 270 Q300 258 0 266 Z"
+        fill="#5e9e47"
+      />
+      <path d="M1420 360 Q1480 318 1600 306 Q1700 300 1800 298 L1800 290 Q1700 292 1600 298 Q1480 310 1420 352 Z" fill="#5e9e47" />
+      <!-- river -->
+      <path d="M1282 352 Q1355 400 1428 352 L1420 372 L1290 372 Z" fill="#2c78c0" />
+      <path d="M1290 362 Q1355 370 1420 362" stroke="#a9dbff" stroke-width="2" fill="none" />
+      <!-- water table with cone of depression at pumping well (x=700) -->
+      <path
+        d="M0 385 Q300 378 560 383 Q650 386 685 420 L700 440 L715 420 Q750 388 840 384 Q1150 386 1290 374"
+        stroke="#0d4f8f"
+        stroke-width="3"
+        stroke-dasharray="14 8"
+        fill="none"
+      />
+      <path d="M1420 374 Q1560 360 1800 352" stroke="#0d4f8f" stroke-width="3" stroke-dasharray="14 8" fill="none" />
+      <path d="M140 368 l18 0 l-9 12 z" fill="#0d4f8f" />
+      <!-- potentiometric surface of confined aquifer -->
+      <path d="M0 230 Q600 236 1100 250 Q1500 262 1800 270" stroke="#b0207a" stroke-width="2.5" stroke-dasharray="4 8" fill="none" />
+      <!-- recharge arrows -->
+      <g stroke="#0d4f8f" stroke-width="3" fill="none" marker-end="url(#ar)">
+        <path d="M230 292 L234 360" />
+        <path d="M320 292 L324 360" />
+        <path d="M410 294 L414 362" />
+      </g>
+      <!-- flow lines -->
+      <g stroke="#0d4f8f" stroke-width="3" fill="none" marker-end="url(#ar)" opacity=".9">
+        <path d="M60 450 Q400 445 600 450 Q660 452 682 440" />
+        <path d="M900 440 Q1150 440 1282 400" />
+        <path d="M1760 440 Q1560 430 1440 400" />
+        <path d="M80 650 Q600 650 1000 625 Q1300 605 1700 615" />
+      </g>
+      <!-- tree -->
+      <g>
+        <rect x="470" y="236" width="10" height="44" fill="#4b3420" />
+        <circle cx="475" cy="226" r="26" fill="#3c7f36" />
+        <circle cx="458" cy="238" r="16" fill="#4c9442" />
+        <rect x="1560" y="262" width="10" height="44" fill="#4b3420" />
+        <circle cx="1565" cy="252" r="24" fill="#3c7f36" />
+        <rect x="1000" y="252" width="9" height="42" fill="#4b3420" />
+        <circle cx="1004" cy="242" r="22" fill="#3c7f36" />
+      </g>
+      <!-- pumping well (unconfined) -->
+      <g>
+        <rect x="690" y="244" width="20" height="40" fill="#8a949c" />
+        <rect x="678" y="236" width="44" height="12" rx="2" fill="#4d5862" />
+        <rect x="693" y="280" width="14" height="200" fill="#e9eef2" stroke="#3f4a54" stroke-width="2" />
+        <g stroke="#3f4a54" stroke-width="1.6"><path d="M693 420 h14 M693 432 h14 M693 444 h14 M693 456 h14 M693 468 h14" /></g>
+        <rect x="695" y="440" width="10" height="38" fill="#3d8fd6" />
+        <path d="M700 436 l-6 -8 h12 z" fill="#0d4f8f" />
+      </g>
+      <!-- artesian well into confined aquifer -->
+      <g>
+        <rect x="1092" y="236" width="20" height="58" fill="#8a949c" />
+        <rect x="1080" y="228" width="44" height="12" rx="2" fill="#4d5862" />
+        <rect x="1095" y="292" width="14" height="380" fill="#e9eef2" stroke="#3f4a54" stroke-width="2" />
+        <g stroke="#3f4a54" stroke-width="1.6"><path d="M1095 600 h14 M1095 612 h14 M1095 624 h14 M1095 636 h14 M1095 648 h14 M1095 660 h14" /></g>
+        <rect x="1097" y="252" width="10" height="418" fill="#3d8fd6" opacity=".9" />
+        <path d="M1102 248 l-6 -8 h12 z" fill="#b0207a" />
+      </g>
+      <!-- labels -->
+      <g font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#1d2a36">
+        <text x="20" y="306" font-weight="bold" fill="#3b2a18">Topsoil</text>
+        <text x="840" y="348" fill="#3b2a18">Unsaturated (vadose) zone</text>
+        <text x="20" y="470" font-weight="bold">Unconfined aquifer (sand &amp; gravel)</text>
+        <text x="20" y="575" font-weight="bold">Clay aquitard</text>
+        <text x="20" y="680" font-weight="bold">Confined aquifer (sandstone)</text>
+        <text x="20" y="760" font-weight="bold" fill="#f3f3f6">Shale</text>
+        <text x="20" y="870" font-weight="bold" fill="#f3f3f6">Fractured granite bedrock</text>
+        <text x="165" y="376" font-size="16" fill="#0d4f8f" font-weight="bold">Water table</text>
+        <text x="1250" y="244" font-size="16" fill="#b0207a">Potentiometric surface</text>
+        <text x="610" y="228" font-size="16">Pumping well</text>
+        <text x="1018" y="220" font-size="16">Flowing artesian well</text>
+        <text x="1302" y="345" font-size="16" fill="#0b3d6e">River</text>
+        <text x="150" y="250" font-size="16">Recharge</text>
+      </g>
+    </svg>
+  </body>
+</html>

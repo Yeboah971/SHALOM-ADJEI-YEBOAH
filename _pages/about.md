@@ -46,7 +46,7 @@ I serve as a reviewer for _Heliyon_ (Elsevier) and develop open geospatial tools
 [Kriging Tools](https://plugins.qgis.org/plugins/kriging_plugin/) (ordinary and universal kriging with variogram diagnostics) and
 [Auto LULC](https://plugins.qgis.org/plugins/auto_lulc/) QGIS plugins.
 
-{% include figure.liquid loading="eager" path="assets/img/field_outcrop.jpg" title="Field mapping at a rock outcrop" class="img-fluid rounded z-depth-1" caption="Rock face mapping during fieldwork in Ghana." %}
+{% include figure.liquid loading="eager" path="assets/img/groundwater_system.jpg" title="Hydrogeological cross-section" class="img-fluid rounded z-depth-1" caption="Hydrogeological cross-section: unconfined sand and gravel aquifer over a clay aquitard, a confined sandstone aquifer, shale and fractured granite bedrock, with recharge, a pumping well cone of depression, a flowing artesian well and groundwater discharge to a river." %}
 
 ### Research interests
 
