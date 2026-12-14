@@ -26,7 +26,7 @@ latest_posts:
 ---
 
 I am a **hydrogeologist and geological engineer** working on groundwater systems, hydro-environmental processes and geohazards. As an
-**Erasmus Mundus Scholar**, I am pursuing the **Joint Master's in Groundwater and Global Change: Impact and Adaptation** at Instituto
+[**Erasmus Mundus Scholar**](https://www.groundwatermaster.eu/), I am pursuing the [**Joint Master's in Groundwater and Global Change: Impact and Adaptation**](https://www.groundwatermaster.eu/) at Instituto
 Superior Técnico, Universidade de Lisboa. I hold a BSc in Geological Engineering from the University of Mines and Technology (UMaT),
 Tarkwa, Ghana, completed as a
 [Pecan Inspire Scholar](https://pecanenergies.com/media-centre/pecan-energies-and-partners-award-scholarships-to-outstanding-ghanaian-students-under-flagship-initiative/).
@@ -46,7 +46,7 @@ I serve as a reviewer for _Heliyon_ (Elsevier) and develop open geospatial tools
 [Kriging Tools](https://plugins.qgis.org/plugins/kriging_plugin/) (ordinary and universal kriging with variogram diagnostics) and
 [Auto LULC](https://plugins.qgis.org/plugins/auto_lulc/) QGIS plugins.
 
-{% include figure.liquid loading="eager" path="assets/img/groundwater_system.jpg" title="Hydrogeological cross-section" class="img-fluid rounded z-depth-1" caption="Hydrogeological cross-section: unconfined sand and gravel aquifer over a clay aquitard, a confined sandstone aquifer, shale and fractured granite bedrock, with recharge, a pumping well cone of depression, a flowing artesian well and groundwater discharge to a river." %}
+{% include figure.liquid loading="eager" path="assets/img/groundwater_system.jpg" title="Hydrogeological cross-section" class="img-fluid rounded z-depth-1" caption="Layered aquifer system and groundwater flow." %}
 
 ### Research interests
 
