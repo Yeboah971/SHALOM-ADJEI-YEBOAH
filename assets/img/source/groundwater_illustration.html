@@ -1,0 +1,103 @@
+<html>
+  <body style="margin: 0">
+    <svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#7ec8f0" />
+          <stop offset="1" stop-color="#d9f1fb" />
+        </linearGradient>
+        <linearGradient id="vad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#c99a63" />
+          <stop offset="1" stop-color="#b98a55" />
+        </linearGradient>
+        <linearGradient id="aq" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#3f8fd0" />
+          <stop offset="1" stop-color="#1f5f9e" />
+        </linearGradient>
+        <pattern id="sand" width="22" height="22" patternUnits="userSpaceOnUse">
+          <circle cx="5" cy="6" r="2.2" fill="#ffffff" opacity=".35" />
+          <circle cx="16" cy="15" r="1.8" fill="#ffffff" opacity=".3" />
+        </pattern>
+        <pattern id="dry" width="26" height="26" patternUnits="userSpaceOnUse">
+          <circle cx="6" cy="8" r="2" fill="#8a6239" opacity=".45" />
+          <circle cx="18" cy="19" r="1.6" fill="#8a6239" opacity=".4" />
+        </pattern>
+        <pattern id="clay" width="40" height="12" patternUnits="userSpaceOnUse">
+          <path d="M0 6 H40" stroke="#6b5a4a" stroke-width="2" opacity=".5" />
+        </pattern>
+        <pattern id="rock" width="60" height="40" patternUnits="userSpaceOnUse">
+          <path d="M0 20 L30 20 M30 0 L30 20 M0 40 L60 40 M45 20 L45 40 M0 20 L60 20" stroke="#4a4a52" stroke-width="2" fill="none" opacity=".6" />
+        </pattern>
+        <marker id="ar" markerUnits="userSpaceOnUse" markerWidth="22" markerHeight="22" refX="12" refY="11" orient="auto">
+          <path d="M0 0 L22 11 L0 22 z" fill="#ffffff" />
+        </marker>
+      </defs>
+      <rect width="900" height="420" fill="url(#sky)" />
+      <circle cx="700" cy="110" r="55" fill="#ffd45c" />
+      <g fill="#ffffff" opacity=".95">
+        <ellipse cx="230" cy="100" rx="90" ry="34" />
+        <ellipse cx="300" cy="85" rx="70" ry="40" />
+        <ellipse cx="170" cy="110" rx="60" ry="26" />
+      </g>
+      <g stroke="#3d8fd6" stroke-width="4" stroke-linecap="round" opacity=".8">
+        <line x1="170" y1="150" x2="160" y2="180" />
+        <line x1="215" y1="150" x2="205" y2="180" />
+        <line x1="260" y1="150" x2="250" y2="180" />
+        <line x1="305" y1="150" x2="295" y2="180" />
+        <line x1="190" y1="200" x2="180" y2="230" />
+        <line x1="240" y1="200" x2="230" y2="230" />
+        <line x1="285" y1="200" x2="275" y2="230" />
+      </g>
+      <!-- ground surface with river valley at right -->
+      <path d="M0 330 L560 330 Q640 330 680 372 L760 372 Q790 340 900 335 L900 900 L0 900 Z" fill="url(#vad)" />
+      <path d="M0 330 L560 330 Q640 330 680 372 L760 372 Q790 340 900 335 L900 900 L0 900 Z" fill="url(#dry)" />
+      <path d="M0 316 L560 316 Q600 316 620 330 L0 330 Z" fill="#5fae4e" />
+      <path d="M790 340 Q830 330 900 322 L900 335 Q800 340 790 340 Z" fill="#5fae4e" />
+      <!-- trees -->
+      <g>
+        <rect x="96" y="262" width="12" height="56" fill="#6b4a2b" />
+        <circle cx="102" cy="250" r="34" fill="#3f8f3c" />
+        <circle cx="82" cy="266" r="22" fill="#4aa046" />
+        <rect x="436" y="270" width="10" height="48" fill="#6b4a2b" />
+        <circle cx="441" cy="258" r="28" fill="#3f8f3c" />
+      </g>
+      <!-- aquifer -->
+      <path d="M0 470 Q300 455 560 465 Q640 470 680 380 L760 380 Q800 440 900 430 L900 660 L0 660 Z" fill="url(#aq)" />
+      <path d="M0 470 Q300 455 560 465 Q640 470 680 380 L760 380 Q800 440 900 430 L900 660 L0 660 Z" fill="url(#sand)" />
+      <!-- river -->
+      <path d="M672 372 L768 372 L760 382 L680 382 Z" fill="#2f7fc8" />
+      <path d="M680 372 Q720 380 760 372" stroke="#bfe6ff" stroke-width="3" fill="none" />
+      <!-- water table -->
+      <path d="M0 470 Q300 455 560 465 Q640 470 680 380" stroke="#e8f6ff" stroke-width="3" stroke-dasharray="12 9" fill="none" />
+      <path d="M760 380 Q800 440 900 430" stroke="#e8f6ff" stroke-width="3" stroke-dasharray="12 9" fill="none" />
+      <path d="M120 448 l14 0 l-7 12 z" fill="#e8f6ff" />
+      <!-- flow arrows -->
+      <g stroke="#ffffff" stroke-width="5" fill="none" marker-end="url(#ar)" opacity=".9">
+        <path d="M70 540 Q300 520 560 530" />
+        <path d="M140 610 Q420 600 640 560 Q690 540 700 470" />
+        <path d="M590 500 Q660 480 690 410" />
+      </g>
+      <!-- clay layer + bedrock -->
+      <rect x="0" y="660" width="900" height="70" fill="#9c8a76" />
+      <rect x="0" y="660" width="900" height="70" fill="url(#clay)" />
+      <rect x="0" y="730" width="900" height="170" fill="#6e6e78" />
+      <rect x="0" y="730" width="900" height="170" fill="url(#rock)" />
+      <!-- well -->
+      <g>
+        <rect x="356" y="250" width="34" height="80" fill="#9aa4ad" />
+        <rect x="346" y="240" width="54" height="14" rx="3" fill="#56616b" />
+        <rect x="360" y="330" width="26" height="325" fill="#e6edf2" stroke="#56616b" stroke-width="3" />
+        <rect x="363" y="470" width="20" height="182" fill="#4aa3e6" />
+        <g stroke="#56616b" stroke-width="2">
+          <line x1="360" y1="520" x2="386" y2="520" />
+          <line x1="360" y1="540" x2="386" y2="540" />
+          <line x1="360" y1="560" x2="386" y2="560" />
+          <line x1="360" y1="580" x2="386" y2="580" />
+          <line x1="360" y1="600" x2="386" y2="600" />
+          <line x1="360" y1="620" x2="386" y2="620" />
+        </g>
+        <path d="M376 466 l-8 -10 h16 z" fill="#ffffff" />
+      </g>
+    </svg>
+  </body>
+</html>
