@@ -1,13 +1,15 @@
 cv:
   name: Shalom Adjei-Yeboah
-  label: Geological Engineer and Groundwater Researcher
+  label: Hydrogeologist and Geological Engineer
   email: shalomadjei003@gmail.com
   location: Lisbon, Portugal
   image: ""
   summary: >-
-    Research-oriented Geological Engineer with a strong foundation in geotechnical engineering and hydro-environmental systems. Experienced
-    in integrating machine learning, numerical modelling and field-based investigations for slope stability, groundwater assessment and
-    infrastructure-related challenges, linking data-driven approaches with physical soil behaviour and engineering decision-making.
+    Hydrogeologist and geological engineer with field, laboratory and modelling experience across groundwater, engineering geology and
+    hydro-environmental systems. Experienced in borehole logging, piezometric and pore-pressure monitoring, hydrochemical and isotopic
+    characterisation of aquifers, seepage and slope stability assessment, and groundwater flow and contaminant transport modelling.
+    Applies geostatistics, GIS and uncertainty-aware machine learning (conformal prediction, explainable AI) to subsurface and geohazard
+    problems.
 
   social_networks:
     - network: ORCID
@@ -56,11 +58,11 @@ cv:
         start_date: 2024-10
         end_date: 2026-09
         highlights:
-          - Assisted in site investigations, including borehole logging, lithological characterisation and laboratory analysis.
-          - Monitored groundwater levels and pore pressure using installed instrumentation.
-          - Performed slope stability analysis to assess embankment safety under varying hydraulic conditions.
-          - Assisted in groundwater flow simulations and contaminant transport modelling.
-          - Contributed to technical reporting and compliance documentation.
+          - Conducted site investigations including borehole logging, lithological characterisation and laboratory index testing.
+          - Monitored piezometric heads and pore-water pressures from installed piezometers and groundwater monitoring wells.
+          - Performed embankment slope stability analyses under varying hydraulic and seepage conditions for dam safety assessment.
+          - Supported numerical groundwater flow and contaminant transport simulations.
+          - Contributed to technical reports and regulatory compliance documentation.
 
       - company: University of Mines and Technology
         position: Intern, Geotechnical Field and Laboratory Analysis
@@ -68,9 +70,9 @@ cv:
         start_date: 2023-10
         end_date: 2023-12
         highlights:
-          - Site characterisation with a senior geotechnician, including soil sampling and lithological mapping.
-          - Core logging of borehole samples, rock face mapping, piezometric readings and rainfall data collection.
-          - Laboratory testing including UCS, Brazilian tensile, triaxial, direct shear and point load tests.
+          - Site characterisation with a senior geotechnician: soil sampling and lithological mapping.
+          - Core logging, rock-face (discontinuity) mapping, piezometric monitoring and rainfall data acquisition.
+          - Determined index and strength properties of soil and rock: UCS, Brazilian tensile strength, triaxial, direct shear and point load tests.
 
       - company: Cadmus Mining Service Limited
         position: Intern, Geological Exploration
@@ -78,8 +80,8 @@ cv:
         start_date: 2023-06
         end_date: 2023-07
         highlights:
-          - Geological mapping and geochemical analysis for gold exploration in the Bogoso terrains of the Tarkwaian.
-          - Field geological and geotechnical data collection, logging and interpretation.
+          - Geological mapping and geochemical sampling for gold exploration in the Tarkwaian of the Bogoso area.
+          - Acquisition, logging and interpretation of field geological and geotechnical data.
           - Garmin GPS and MapInfo mapping of sampling points and topography; auger drilling QA/QC sampling.
 
       - company: Ghana Water Company Limited
@@ -88,9 +90,9 @@ cv:
         start_date: 2022-10
         end_date: 2022-12
         highlights:
-          - Physicochemical and microbiological analysis of groundwater and treated water.
-          - Principal component analysis of groundwater isotopic data to assess origin and recharge.
-          - Hydrochemical characterisation of aquifer systems and potential fluoride sources.
+          - Physicochemical and microbiological analysis of raw groundwater and treated water against drinking-water standards.
+          - Principal component analysis of groundwater isotopic data to constrain groundwater origin and recharge.
+          - Hydrochemical characterisation of aquifer systems and identification of potential fluoride sources.
 
     Projects:
       - name: AngloGold Ashanti Iduapriem
