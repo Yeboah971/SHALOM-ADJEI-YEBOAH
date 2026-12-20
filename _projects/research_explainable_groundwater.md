@@ -1,58 +1,42 @@
 ---
 layout: page
 title: Explainable, uncertainty-aware groundwater modelling
-description: Current direction. How much should we trust a machine-learning explanation of a groundwater forecast?
+description: Current direction. How far can we trust a machine-learning explanation of a groundwater forecast?
 importance: 0
 category: research
 ---
 
-_Current research direction (from December 2026). This page sets out the question I am building towards and how I plan to test it; results will be added as the work progresses._
+_Current research direction, started December 2026. Results will be added as the work progresses._
 
 ### The question
 
-Calibrating a groundwater model to field data (history matching) never gives one "true" aquifer. It gives a whole **ensemble of models that
-all fit the observations equally well**. Hydrologists call this _equifinality_; machine-learning researchers call it the _Rashomon effect_ or
-_underspecification_. Each of those plausible aquifers can give a different answer to the question "what drives this forecast?".
-
-Explainable AI tools such as SHAP are now routinely applied to groundwater models and their machine-learning surrogates, but almost always to
-a single model. My aim is to treat an explanation as **uncertain in its own right**: measure how much attributions vary across a
-history-matched ensemble, separate the part that comes from real uncertainty about the aquifer from the part that comes from surrogate error
-or estimator noise, and ask **which measurements would make the model's reasoning trustworthy**, not just its forecasts.
+Calibrating a groundwater model never gives one "true" aquifer. It gives an **ensemble of models that all fit the data** (equifinality, or
+the Rashomon effect in ML), and each one can explain the same forecast differently. Explainable AI is usually applied to a single model. I
+treat the explanation itself as **uncertain**, and ask which measurements would make it trustworthy.
 
 ### Research questions
 
-1. How much do attributions of a groundwater forecast (heads, baseflow, streamflow depletion) vary across a history-matched posterior
-   ensemble compared with the prior, and how much of that spread is aquifer uncertainty, surrogate error and estimator noise?
-2. Do surrogate-based SHAP rankings agree with physics-based baselines such as Sobol' indices and Shapley effects of the full model, FOSM
-   parameter contributions and adjoint sensitivity maps? When they disagree, which step of the explanation chain failed?
-3. How do interventional and observational Shapley values differ under the parameter correlations that history matching creates?
-4. Which observations most reduce _explanation_ uncertainty, and is that the same set that most reduces _forecast_ uncertainty?
+1. How much do SHAP attributions of a forecast vary across a history-matched ensemble, and how much of that is aquifer uncertainty versus
+   surrogate error?
+2. Do surrogate-based explanations agree with physics-based sensitivity (Sobol' indices, FOSM, adjoint maps)?
+3. Which observations most reduce _explanation_ uncertainty, and are they the same ones that reduce _forecast_ uncertainty?
+
+### Two layers of uncertainty
+
+- **Aquifer uncertainty:** prior and posterior ensembles from geostatistics and PEST++ (IES, FOSM). This is uncertainty about the physics.
+- **Surrogate uncertainty:** **spatio-temporal conformal prediction** on the ML emulators, giving prediction intervals with coverage
+  guarantees that are adapted to spatial and temporal dependence. This builds on my
+  [conformal prediction work in geotechnics]({{ '/projects/research_slope_stability/' | relative_url }}).
+
+The two are complementary: conformal intervals say how far to trust the surrogate, the ensemble says how far to trust the aquifer model.
 
 ### Approach
 
-- **Synthetic benchmark first.** A Freyberg-type MODFLOW 6 model with a known "true" field, synthetic observations and forecasts.
-- **Prior and posterior ensembles.** Geostatistical priors (variograms, Karhunen–Loève fields) and history matching with PESTPP-IES, with
-  linear (FOSM) analysis as the reference.
-- **Surrogates and explanations.** Machine-learning emulators validated by coverage on spatial and scenario hold-outs (including conformal
-  prediction), then SHAP, integrated gradients and Shapley effects computed for each ensemble member.
-- **Analysis.** Variance decomposition of attributions, rank stability across members, agreement with physics-based sensitivity, and an
-  "explanation data worth" analysis that extends FOSM data worth from forecasts to explanations.
-- **Real case study** once the method is proven on the benchmark.
-
-This builds directly on my earlier work combining [conformal prediction and explainable ML]({{ '/projects/research_slope_stability/' | relative_url }}) for
-geotechnical problems, and on my experience with groundwater monitoring and flow modelling in Ghana.
+1. Synthetic Freyberg-type MODFLOW 6 benchmark with a known true field.
+2. Prior and posterior ensembles with PEST++ and pyEMU.
+3. Surrogates with spatio-temporal conformal intervals, then SHAP for each ensemble member.
+4. Compare with physics-based sensitivity; then a real case study.
 
 ### Toolchain
 
-MODFLOW 6 and FloPy; PEST++ (GLM, IES, SEN) and pyEMU; GSTools; SALib; scikit-learn, PyTorch and GPyTorch; shap and Captum; MAPIE for
-conformal prediction.
-
-### Learning plan
-
-I am working through a structured 24-week curriculum covering groundwater flow physics, how MODFLOW solves it, inverse problems and
-calibration, geostatistics, Bayesian uncertainty quantification, global sensitivity analysis, surrogate modelling and the theory of
-explainable AI, with a coded milestone for each module (for example, my own finite-volume solver checked against MODFLOW, and a FOSM vs.
-ensemble vs. MCMC comparison on the Freyberg model).
-
-**Key reading:** Beven (2006) on equifinality; Fisher et al. (2019) and D'Amour et al. (2020) on Rashomon sets and underspecification;
-White et al. (2020) on PEST++.
+MODFLOW 6, FloPy, PEST++, pyEMU, GSTools, SALib, PyTorch, shap, MAPIE.
