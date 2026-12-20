@@ -32,9 +32,10 @@ I hold a BSc in Geological Engineering from UMaT, Ghana, as a
 
 ### Research direction
 
-**Explainable, uncertainty-aware groundwater modelling.** Calibrating a groundwater model gives many aquifer models that fit the data
-equally well, and each can explain the same forecast differently. The question I want to build on: how far can we trust a machine-learning
-explanation of a groundwater forecast? [More]({{ '/projects/research_explainable_groundwater/' | relative_url }})
+**Contaminant transport in heterogeneous aquifers.** Groundwater models are usually calibrated to water levels, which say little about
+the preferential pathways that carry contaminants. Two models that match the same heads can predict very different plume arrival times. I
+want to understand how reliably we can forecast where a plume goes and when it reaches a well or river, and which measurements make those
+forecasts trustworthy. [More]({{ '/projects/research_contaminant_transport/' | relative_url }})
 
 ### Recent work
 
@@ -55,7 +56,7 @@ Reviewer for _Heliyon_ (Elsevier). Developer of the [Kriging Tools](https://plug
 
 ### Research interests
 
-- Explainable, uncertainty-aware groundwater modelling
+- Contaminant transport in heterogeneous aquifers and its predictive uncertainty
 - Groundwater flow and solute transport modelling; aquifer characterisation
 - Hydrochemistry and isotope hydrology for recharge and contaminant source assessment
 - Groundwater resources under climate and land use change

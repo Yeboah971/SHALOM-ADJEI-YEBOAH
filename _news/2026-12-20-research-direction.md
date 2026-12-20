@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Started a new research direction: [explainable, uncertainty-aware groundwater modelling]({{ '/projects/research_explainable_groundwater/' | relative_url }}): how far can we trust a machine-learning explanation of a groundwater forecast?
+Started a new research direction: [predicting contaminant transport in heterogeneous aquifers]({{ '/projects/research_contaminant_transport/' | relative_url }}), and how reliably we can forecast when a plume reaches a well or river.
