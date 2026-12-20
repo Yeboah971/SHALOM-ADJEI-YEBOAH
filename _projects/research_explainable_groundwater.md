@@ -21,3 +21,7 @@ applied to a single model.
 1. How much do explanations of a forecast vary across models that all fit the data?
 2. Do machine-learning explanations agree with physics-based sensitivity of the groundwater model?
 3. Which measurements would make those explanations more trustworthy?
+
+### Tools
+
+MODFLOW 6, FloPy, PEST++, pyEMU, GSTools, SALib, PyTorch, shap.
