@@ -32,10 +32,9 @@ I hold a BSc in Geological Engineering from UMaT, Ghana, as a
 
 ### Research direction
 
-**Explainable, uncertainty-aware groundwater modelling.** A calibrated groundwater model is never unique: many aquifer models fit the data,
-and each can explain the same forecast differently. I combine MODFLOW 6 and PEST++ with machine-learning surrogates, explainable AI and
-conformal prediction to ask how far we can trust those explanations, and which measurements would make them trustworthy.
-[More]({{ '/projects/research_explainable_groundwater/' | relative_url }})
+**Explainable, uncertainty-aware groundwater modelling.** Calibrating a groundwater model gives many aquifer models that fit the data
+equally well, and each can explain the same forecast differently. The question I want to build on: how far can we trust a machine-learning
+explanation of a groundwater forecast? [More]({{ '/projects/research_explainable_groundwater/' | relative_url }})
 
 ### Recent work
 
@@ -56,12 +55,12 @@ Reviewer for _Heliyon_ (Elsevier). Developer of the [Kriging Tools](https://plug
 
 ### Research interests
 
-- Explainable, uncertainty-aware groundwater modelling (MODFLOW 6, PEST++, ML surrogates, XAI)
+- Explainable, uncertainty-aware groundwater modelling
 - Groundwater flow and solute transport modelling; aquifer characterisation
 - Hydrochemistry and isotope hydrology for recharge and contaminant source assessment
 - Groundwater resources under climate and land use change
 - Slope stability, seepage and geotechnical risk in mining and embankment settings
-- Uncertainty quantification, including spatio-temporal conformal prediction, and explainable ML in the geosciences
+- Uncertainty quantification (conformal prediction) and explainable machine learning in the geosciences
 - Geospatial analysis: DEM morphometry, geostatistics (kriging), flood and landslide susceptibility
 
 ### Skills

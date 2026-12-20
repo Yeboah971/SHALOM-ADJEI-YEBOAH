@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Started a new research direction: [explainable, uncertainty-aware groundwater modelling]({{ '/projects/research_explainable_groundwater/' | relative_url }}), joining MODFLOW 6 and PEST++ with machine-learning surrogates and explainable AI.
+Started a new research direction: [explainable, uncertainty-aware groundwater modelling]({{ '/projects/research_explainable_groundwater/' | relative_url }}): how far can we trust a machine-learning explanation of a groundwater forecast?
