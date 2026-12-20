@@ -25,32 +25,37 @@ latest_posts:
   enabled: false
 ---
 
-I am a **hydrogeologist and geological engineer** working on groundwater systems, hydro-environmental processes and geohazards. As an
-**Erasmus Mundus Scholar**, I am pursuing the [**Joint Master's in Groundwater and Global Change: Impact and Adaptation**](https://www.groundwatermaster.eu/) at Instituto
-Superior Técnico, Universidade de Lisboa. I hold a BSc in Geological Engineering from the University of Mines and Technology (UMaT),
-Tarkwa, Ghana, completed as a
+I am a **hydrogeologist and geological engineer** and an **Erasmus Mundus Scholar** in the
+[Joint Master's in Groundwater and Global Change](https://www.groundwatermaster.eu/) at Instituto Superior Técnico, Universidade de Lisboa.
+I hold a BSc in Geological Engineering from UMaT, Ghana, as a
 [Pecan Inspire Scholar](https://pecanenergies.com/media-centre/pecan-energies-and-partners-award-scholarships-to-outstanding-ghanaian-students-under-flagship-initiative/).
 
-My research couples **field characterisation, numerical modelling and statistical learning** to quantify subsurface behaviour and its
-uncertainty. Recent work includes conformal prediction for slope stability and subgrade bearing capacity, explainable machine learning for
-the residual shear strength of clay soils (deployed as a free [web app](https://geotechnical01.streamlit.app/) that predicts the residual
-friction angle from soil index properties), DEM-based basin morphometry of the Pra, Tano, Ankobra and Bia river basins, and GIS-based flood
-and landslide susceptibility mapping in southern Ghana.
+### Research direction
 
-With the Groundwater and Dam Safety Unit of the Water Resources Commission of Ghana, I carried out borehole logging and lithological
-characterisation, monitored piezometric heads and pore-water pressures, assessed embankment stability under varying hydraulic
-conditions, and supported groundwater flow and contaminant transport simulations. Earlier, at Ghana Water Company, I worked on the
-hydrochemical and isotopic characterisation of aquifers, including principal component analysis of groundwater isotopic data to constrain
-recharge sources and fluoride provenance.
+**Explainable, uncertainty-aware groundwater modelling.** Calibrating a groundwater model gives many aquifer models that fit the data
+equally well, and each can explain the same forecast differently. The question I want to build on: how far can we trust a machine-learning
+explanation of a groundwater forecast? [More]({{ '/projects/research_explainable_groundwater/' | relative_url }})
 
-I serve as a reviewer for _Heliyon_ (Elsevier) and develop open geospatial tools, including the
-[Kriging Tools](https://plugins.qgis.org/plugins/kriging_plugin/) (ordinary and universal kriging with variogram diagnostics) and
+### Recent work
+
+Conformal prediction for slope stability and subgrade bearing capacity; explainable ML for the residual strength of clay soils
+([web app](https://geotechnical01.streamlit.app/)); basin morphometry and flood and landslide susceptibility mapping in Ghana.
+
+### Field experience
+
+Borehole logging, piezometric and pore-pressure monitoring, embankment stability and groundwater flow modelling with the Water Resources
+Commission of Ghana; hydrochemical and isotopic aquifer characterisation with Ghana Water Company.
+
+### Tools and service
+
+Reviewer for _Heliyon_ (Elsevier). Developer of the [Kriging Tools](https://plugins.qgis.org/plugins/kriging_plugin/) and
 [Auto LULC](https://plugins.qgis.org/plugins/auto_lulc/) QGIS plugins.
 
 {% include figure.liquid loading="eager" path="assets/img/groundwater_system.jpg" title="Hydrogeological cross-section" class="img-fluid rounded z-depth-1" caption="Hydrogeological cross-section" %}
 
 ### Research interests
 
+- Explainable, uncertainty-aware groundwater modelling
 - Groundwater flow and solute transport modelling; aquifer characterisation
 - Hydrochemistry and isotope hydrology for recharge and contaminant source assessment
 - Groundwater resources under climate and land use change
