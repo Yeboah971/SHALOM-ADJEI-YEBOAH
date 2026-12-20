@@ -37,6 +37,11 @@ the residual shear strength of clay soils (deployed as a free [web app](https://
 friction angle from soil index properties), DEM-based basin morphometry of the Pra, Tano, Ankobra and Bia river basins, and GIS-based flood
 and landslide susceptibility mapping in southern Ghana.
 
+**Where I am heading.** I am now building towards **explainable, uncertainty-aware groundwater modelling** that joins process-based
+models (MODFLOW 6, PEST++) with machine learning. Calibrating a groundwater model yields many aquifer models that fit the data equally well,
+and each can explain the same forecast differently. My question is how far we should trust a machine-learning explanation of a groundwater
+forecast, and which measurements would make it trustworthy. [Read more about this direction]({{ '/projects/research_explainable_groundwater/' | relative_url }}).
+
 With the Groundwater and Dam Safety Unit of the Water Resources Commission of Ghana, I carried out borehole logging and lithological
 characterisation, monitored piezometric heads and pore-water pressures, assessed embankment stability under varying hydraulic
 conditions, and supported groundwater flow and contaminant transport simulations. Earlier, at Ghana Water Company, I worked on the
@@ -51,6 +56,7 @@ I serve as a reviewer for _Heliyon_ (Elsevier) and develop open geospatial tools
 
 ### Research interests
 
+- **Explainable, uncertainty-aware groundwater modelling:** MODFLOW 6, history matching and Bayesian UQ (PEST++), ML surrogates and XAI
 - Groundwater flow and solute transport modelling; aquifer characterisation
 - Hydrochemistry and isotope hydrology for recharge and contaminant source assessment
 - Groundwater resources under climate and land use change
