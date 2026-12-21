@@ -9,7 +9,7 @@ cv:
     hydro-environmental systems. Experienced in borehole logging, piezometric and pore-pressure monitoring, hydrochemical and isotopic
     characterisation of aquifers, seepage and slope stability assessment, and groundwater flow and contaminant transport modelling.
     Applies geostatistics, GIS and uncertainty-aware machine learning (conformal prediction, explainable AI) to subsurface and geohazard
-    problems. Current research direction: predicting contaminant transport in heterogeneous aquifers.
+    problems. Research directions span contaminant transport, groundwater under global change, isotope hydrology, geohazards and data-driven geoscience.
 
   social_networks:
     - network: ORCID
@@ -71,9 +71,9 @@ cv:
         start_date: 2023-10
         end_date: 2023-12
         highlights:
-          - Site characterisation with a senior geotechnician: soil sampling and lithological mapping.
+          - "Site characterisation with a senior geotechnician: soil sampling and lithological mapping."
           - Core logging, rock-face (discontinuity) mapping, piezometric monitoring and rainfall data acquisition.
-          - Determined index and strength properties of soil and rock: UCS, Brazilian tensile strength, triaxial, direct shear and point load tests.
+          - "Determined index and strength properties of soil and rock: UCS, Brazilian tensile strength, triaxial, direct shear and point load tests."
 
       - company: Cadmus Mining Service Limited
         position: Intern, Geological Exploration

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Started a new research direction: [predicting contaminant transport in heterogeneous aquifers]({{ '/projects/research_contaminant_transport/' | relative_url }}), and how reliably we can forecast when a plume reaches a well or river.
+Set out my [research directions]({{ '/projects/research_directions/' | relative_url }}): contaminant transport, groundwater under global change, isotope hydrology, geohazards and data-driven geoscience.
