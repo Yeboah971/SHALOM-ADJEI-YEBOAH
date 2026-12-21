@@ -30,12 +30,17 @@ I am a **hydrogeologist and geological engineer** and an **Erasmus Mundus Schola
 I hold a BSc in Geological Engineering from UMaT, Ghana, as a
 [Pecan Inspire Scholar](https://pecanenergies.com/media-centre/pecan-energies-and-partners-award-scholarships-to-outstanding-ghanaian-students-under-flagship-initiative/).
 
-### Research direction
+### Research directions
 
-**Contaminant transport in heterogeneous aquifers.** Groundwater models are usually calibrated to water levels, which say little about
-the preferential pathways that carry contaminants. Two models that match the same heads can predict very different plume arrival times. I
-want to understand how reliably we can forecast where a plume goes and when it reaches a well or river, and which measurements make those
-forecasts trustworthy. [More]({{ '/projects/research_contaminant_transport/' | relative_url }})
+I am open to experimenting across hydrogeology, engineering geology and data science. The themes I want to build on:
+
+- **Contaminant transport and water quality**: forecasting plume pathways and their uncertainty in heterogeneous aquifers
+- **Groundwater under global change**: recharge, drought and land-use change in data-scarce basins
+- **Isotopes and hydrochemistry**: tracing water sources and separating natural from mining and urban pollution
+- **Geohazards and mine water**: seepage, pore pressure and the stability of slopes and tailings dams
+- **Data-driven geoscience**: machine learning, geostatistics and remote sensing with honest uncertainty
+
+[Open questions in each theme]({{ '/projects/research_directions/' | relative_url }})
 
 ### Recent work
 
@@ -53,16 +58,6 @@ Reviewer for _Heliyon_ (Elsevier). Developer of the [Kriging Tools](https://plug
 [Auto LULC](https://plugins.qgis.org/plugins/auto_lulc/) QGIS plugins.
 
 {% include figure.liquid loading="eager" path="assets/img/groundwater_system.jpg" title="Hydrogeological cross-section" class="img-fluid rounded z-depth-1" caption="Hydrogeological cross-section" %}
-
-### Research interests
-
-- Contaminant transport in heterogeneous aquifers and its predictive uncertainty
-- Groundwater flow and solute transport modelling; aquifer characterisation
-- Hydrochemistry and isotope hydrology for recharge and contaminant source assessment
-- Groundwater resources under climate and land use change
-- Slope stability, seepage and geotechnical risk in mining and embankment settings
-- Uncertainty quantification (conformal prediction) and explainable machine learning in the geosciences
-- Geospatial analysis: DEM morphometry, geostatistics (kriging), flood and landslide susceptibility
 
 ### Skills
 
