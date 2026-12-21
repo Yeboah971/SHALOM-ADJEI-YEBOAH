@@ -227,3 +227,143 @@ body::after {
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 70' preserveAspectRatio='none'%3E%3Cpath d='M0 35 C150 5 300 65 450 35 S750 5 900 35 1050 65 1200 35 V70 H0Z' fill='%232aa3c4' fill-opacity='0.25'/%3E%3Cpath d='M0 45 C200 20 400 70 600 45 S1000 20 1200 45 V70 H0Z' fill='%230e6a8f' fill-opacity='0.35'/%3E%3C/svg%3E")
     center / 100% 100% no-repeat;
 }
+
+/* Phones and small tablets */
+@media (max-width: 576px) {
+  body {
+    font-size: 0.98rem;
+    line-height: 1.65;
+  }
+  h1,
+  .post-title {
+    font-size: 2rem;
+    line-height: 1.15;
+  }
+  h2 {
+    font-size: 1.5rem;
+  }
+  h3 {
+    font-size: 1.2rem;
+  }
+  .container,
+  main.container {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+  .post-header {
+    padding-bottom: 1rem;
+    margin-bottom: 1.2rem;
+  }
+  .post-header::after {
+    width: 130px;
+  }
+
+  /* About: smaller, centred profile photo with its caption */
+  .profile.float-right,
+  .profile {
+    float: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0.5rem 0 1.5rem !important;
+    text-align: center;
+  }
+  .profile img,
+  .profile picture img {
+    width: 200px !important;
+    max-width: 200px !important;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+  }
+  .profile .more-info {
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    color: var(--global-text-color-light);
+    margin-top: 0.8rem;
+  }
+  .profile .more-info p {
+    margin: 0;
+  }
+
+  /* News: show every item instead of a tiny scroll box */
+  .news .table-responsive {
+    max-height: none !important;
+    overflow: visible;
+  }
+  .news table th {
+    width: 5.6rem !important;
+    padding-right: 0.6rem;
+    font-size: 0.82rem;
+    white-space: nowrap;
+  }
+  .news table td {
+    font-size: 0.93rem;
+  }
+  .news {
+    margin-bottom: 2rem;
+  }
+
+  /* Publications: compact pill badge above each entry */
+  .publications ol.bibliography li {
+    padding: 0.6rem 0;
+  }
+  .publications .abbr {
+    display: flex;
+    margin-bottom: 0.4rem;
+  }
+  .publications .abbr abbr,
+  .publications .abbr .badge {
+    max-width: max-content !important;
+    min-width: 0 !important;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+  }
+
+  /* Tables: tighter cells */
+  .skills-table table th,
+  .skills-table table td {
+    padding: 0.55rem 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  /* CV: less padding, timeline content uses the full width */
+  .cv .card .card-body,
+  .card .card-body {
+    padding: 1rem;
+  }
+  .list-group-item .date-column {
+    text-align: left !important;
+    margin-bottom: 0.3rem;
+  }
+  .list-group-item .date-column .table-cv tbody {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  .list-group-item .date-column .table-cv td {
+    padding: 0;
+  }
+  .list-group-item .date-column .location {
+    margin: 0;
+  }
+  .list-group-item .row > [class*="col-"] {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .list-group-item .title.ml-1,
+  .list-group-item .ml-1 {
+    margin-left: 0 !important;
+  }
+  .list-group-item ul.items {
+    padding-left: 1.1rem;
+  }
+
+  /* Project images and figures */
+  figure {
+    margin-bottom: 1.4rem;
+  }
+  body::after {
+    height: 45px;
+    margin-top: 2rem;
+  }
+}
