@@ -1,0 +1,230 @@
+/* Water theme: site-wide colours, typography and decorations. Loaded from _includes/footer.liquid. */
+
+:root {
+  --global-theme-color: #0e7fa8;
+  --global-hover-color: #0a5f80;
+  --water-deep: #0b3d5c;
+  --water-mid: #0e6a8f;
+  --water-light: #2aa3c4;
+  --water-foam: rgba(42, 163, 196, 0.12);
+  --font-body: "Inter", "Roboto", system-ui, sans-serif;
+  --font-heading: "Source Serif 4", Georgia, serif;
+}
+html[data-theme="dark"] {
+  --global-theme-color: #4cc3e0;
+  --global-hover-color: #8fdcef;
+  --water-foam: rgba(76, 195, 224, 0.12);
+}
+
+/* Typography */
+body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.7;
+  letter-spacing: -0.003em;
+}
+h1,
+h2,
+h3,
+h4,
+.post-title,
+.page-title,
+.card-title,
+.navbar-brand.title {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+h1,
+.post-title {
+  font-size: 2.6rem;
+}
+h2 {
+  font-size: 1.9rem;
+}
+h3 {
+  font-size: 1.4rem;
+}
+.post-description,
+.desc {
+  font-family: var(--font-body);
+  color: var(--global-text-color-light);
+}
+a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+/* Navbar: frosted bar with a thin water line */
+.navbar {
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 0 !important;
+}
+.navbar::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--water-deep), var(--water-light), var(--water-mid));
+  opacity: 0.85;
+}
+.navbar-brand.title {
+  font-size: 1.35rem;
+}
+.navbar-brand.title .font-weight-bold,
+.navbar-brand.title strong {
+  color: var(--global-theme-color);
+}
+.navbar-nav .nav-item .nav-link {
+  font-weight: 500;
+}
+
+/* Page headers: a wave line under every title */
+.post-header {
+  position: relative;
+  padding-bottom: 1.4rem;
+  margin-bottom: 1.6rem;
+}
+.post-header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 180px;
+  height: 14px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 14'%3E%3Cpath d='M0 7 C15 1 30 13 45 7 S75 1 90 7 120 13 135 7 165 1 180 7' fill='none' stroke='%232aa3c4' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E")
+    no-repeat;
+}
+
+/* Section headings inside pages get a small droplet marker */
+article h3,
+.publications h2,
+h2.category {
+  position: relative;
+}
+article > h3::before,
+article > div > h3::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 14px;
+  margin-right: 0.55rem;
+  background: var(--global-theme-color);
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  transform: rotate(180deg) translateY(-1px);
+  vertical-align: middle;
+}
+
+/* Cards (projects, repositories) */
+.card {
+  border-radius: 14px !important;
+  overflow: hidden;
+  border: 1px solid var(--global-divider-color) !important;
+  box-shadow: 0 6px 18px rgba(14, 106, 143, 0.08) !important;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(14, 106, 143, 0.16) !important;
+}
+.card .card-title {
+  font-size: 1.25rem;
+}
+.projects h2.category {
+  float: none !important;
+  text-align: left !important;
+  width: 100%;
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  text-transform: capitalize;
+  color: var(--global-text-color);
+  border-bottom: 0;
+  padding-bottom: 0.6rem;
+  margin-top: 2.5rem;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 10'%3E%3Cpath d='M0 5 C10 1 20 9 30 5 S50 1 60 5 80 9 90 5 110 1 120 5' fill='none' stroke='%232aa3c4' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")
+    left bottom / 120px 10px no-repeat;
+}
+
+/* Publications */
+.publications h2.bibliography {
+  font-family: var(--font-heading);
+  color: var(--global-theme-color);
+  border-top: 0;
+}
+.publications ol.bibliography li {
+  border-radius: 12px;
+  padding: 0.6rem 0.4rem;
+  transition: background 0.2s ease;
+}
+.publications ol.bibliography li:hover {
+  background: var(--water-foam);
+}
+.publications .abbr abbr,
+.publications .abbr .badge {
+  background: linear-gradient(135deg, var(--water-mid), var(--water-light)) !important;
+  border-radius: 6px;
+}
+.publications .title {
+  font-weight: 600;
+}
+
+/* Tables (skills, news) */
+.skills-table table,
+table.table {
+  border-radius: 12px;
+  overflow: hidden;
+}
+.skills-table thead th {
+  background: var(--water-foam);
+  font-weight: 600;
+}
+.news table th,
+.news .table th {
+  color: var(--global-theme-color);
+  font-weight: 600;
+}
+
+/* Profile picture ring */
+.profile img.rounded-circle {
+  box-shadow:
+    0 0 0 5px var(--global-bg-color),
+    0 0 0 8px var(--water-light),
+    0 12px 30px rgba(14, 106, 143, 0.25);
+}
+
+/* Figures */
+figure img.rounded,
+.img-fluid.rounded {
+  border-radius: 14px !important;
+}
+
+/* Buttons */
+.btn-outline-primary,
+.publications .links a.btn {
+  border-radius: 999px !important;
+}
+
+/* CV */
+.cv .card,
+.cv .list-group-item {
+  border-radius: 12px;
+}
+
+/* Page bottom: a soft wave above the page end */
+main.container,
+.container.mt-5 {
+  position: relative;
+}
+body::after {
+  content: "";
+  display: block;
+  height: 70px;
+  margin-top: 3rem;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 70' preserveAspectRatio='none'%3E%3Cpath d='M0 35 C150 5 300 65 450 35 S750 5 900 35 1050 65 1200 35 V70 H0Z' fill='%232aa3c4' fill-opacity='0.25'/%3E%3Cpath d='M0 45 C200 20 400 70 600 45 S1000 20 1200 45 V70 H0Z' fill='%230e6a8f' fill-opacity='0.35'/%3E%3C/svg%3E")
+    center / 100% 100% no-repeat;
+}
